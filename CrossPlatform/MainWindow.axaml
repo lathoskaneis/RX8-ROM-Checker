@@ -1,0 +1,25 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Rx8.RomChecker.MainWindow"
+        Title="RX-8 ROM Checker" Width="680" Height="540" MinWidth="500" MinHeight="460"
+        Icon="avares://RomChecker/Assets/RomChecker.ico">
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+    <StackPanel Margin="24" Spacing="16">
+      <TextBlock Text="RX-8 ROM Checker" FontSize="26" FontWeight="Bold" />
+      <Border x:Name="DropArea" Height="145" CornerRadius="12"
+              BorderBrush="#4B8690" BorderThickness="1" Background="#122832"
+              DragDrop.AllowDrop="True">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+          <TextBlock Text="Drop a ROM file here" FontSize="21" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+          <TextBlock Text="or use Choose BIN" Opacity="0.75" HorizontalAlignment="Center"/>
+        </StackPanel>
+      </Border>
+      <Button x:Name="ChooseButton" Content="Choose BIN…" Padding="18,9"/>
+      <TextBox x:Name="Result" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap"
+               FontFamily="monospace" Background="Transparent" BorderThickness="0" Padding="0"
+               Text="Select a file to see its ROM information."/>
+      <TextBlock x:Name="Status" TextWrapping="Wrap" Opacity="0.8"
+                 Text="Offline and read-only. Checksum is not checked."/>
+    </StackPanel>
+  </ScrollViewer>
+</Window>

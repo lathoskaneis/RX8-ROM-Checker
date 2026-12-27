@@ -9,10 +9,11 @@ whether a ROM is safe to flash.
 
 The local `Apps/` folder contains standalone builds:
 
-- Windows x64: `Apps/Windows/RomChecker.exe`
-- Linux x64: `Apps/Linux/RomChecker` (make executable if necessary)
-- macOS: the Intel or Apple Silicon app in `Apps/`
-- macOS original Swift version: `Apps/RX-8 ROM Checker Swift.app`
+- Windows x64: `Apps/Windows/RX-8 ROM Checker.exe`
+- Linux x64: `Apps/Linux/RX-8 ROM Checker` (make executable if necessary)
+- macOS Intel: `Apps/macOS Intel/RX-8 ROM Checker.app`
+- macOS Apple Silicon: `Apps/macOS Apple Silicon/RX-8 ROM Checker.app`
+- macOS original Swift version: `Apps/macOS Swift/RX-8 ROM Checker.app`
 
 The Windows and Linux builds and interactive drag-and-drop have not been
 verified on those platforms. The apps are local build outputs and are not
@@ -27,11 +28,13 @@ dotnet publish CrossPlatform/Rx8.RomChecker.csproj -c Release -r win-x64 --self-
 ```
 
 Replace `win-x64` with `linux-x64`, `osx-x64` or `osx-arm64`. macOS
-publishing produces an executable, not an app bundle.
+publishing produces an executable, not an app bundle. The published Windows
+or Linux executable can be renamed to `RX-8 ROM Checker.exe` or
+`RX-8 ROM Checker`, respectively.
 
 The original AppKit source is in `MacOS-Swift/`. On macOS,
-`bash MacOS-Swift/build.sh` builds its app in `Apps/` and refuses to overwrite
-an existing app.
+`bash MacOS-Swift/build.sh` builds its app in `Apps/macOS Swift/` and refuses
+to overwrite an existing app.
 
 ## Test
 

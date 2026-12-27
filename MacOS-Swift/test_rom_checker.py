@@ -8,7 +8,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-EXECUTABLE = ROOT / "Apps/RX-8 ROM Checker Swift.app/Contents/MacOS/RomChecker"
+EXECUTABLE = ROOT / "Apps/macOS Swift/RX-8 ROM Checker.app/Contents/MacOS/RomChecker"
 SAMPLES = Path(os.environ["RX8_ROM_SAMPLES"]) if os.environ.get("RX8_ROM_SAMPLES") else None
 MARKER = b"Copr.DENSO2000SSW-"
 
